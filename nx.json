@@ -137,6 +137,9 @@
       "options": {
         "targetName": "test"
       }
+    },
+    {
+      "plugin": "@nx/angular"
     }
   ],
   "defaultBase": "master"
